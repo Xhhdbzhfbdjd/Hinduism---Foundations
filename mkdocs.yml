@@ -1,0 +1,25 @@
+site_name: Hinduism Foundational Texts
+site_description: Bias-minimized study resource based on 5 foundational works.
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: indigo
+  features:
+    - navigation.tabs
+    - search.suggest
+    - toc.follow
+
+markdown_extensions:
+  - footnotes
+  - admonition
+  - toc:
+      permalink: true
+
+nav:
+nav:
+  - Home: index.md
+  - Editorial Standards: methodology/standards.md
+  - Texts:
+    - Upanishads: texts/upanishads.md
